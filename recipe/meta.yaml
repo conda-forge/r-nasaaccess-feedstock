@@ -3,14 +3,14 @@
 
 package:
   name: r-nasaaccess
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: https://github.com/imohamme/NASAaccess/archive/V{{ version }}.tar.gz
   sha256: 0680226e129d702ce2209bedf80cb96f3a75e8e83a8697210a1a36451bfa799d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
